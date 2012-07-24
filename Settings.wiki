@@ -155,6 +155,7 @@ eaccelerator.shm_only = "0"
 }}}
 
 = Deprecated settings =
+
 The following settings are deprecated since the removal of the content cache, key/value store and session handler in 0.9.6.
 
 == eaccelerator.compress ==
