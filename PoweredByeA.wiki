@@ -1,0 +1,647 @@
+= Websites powered by eAccelerator =
+
+On this page you can put your website/company when you're using eAccelerator. There are three groups:
+
+ * Websites using eAccelerator
+ * Companies offering hosting with eAccelerator enabled
+ * Companies offering commercial support for eAccelerator
+
+Place your website here ordered by the first letter. So if you want to be on top of the list you need to call your website aaaaaa. If you place your link here, please link back to this website! For the first group we don't require it but we would appreciate when you do so. Also add the date when you add the link.
+
+== Websites using eAccelerator ==
+
+ * http://www.3mb.de/ (2011/03/09) Web Agency
+
+ * http://www.ohnerauchen.de/ (2011/03/09) Community for quit smoking
+
+ * http://www.fixweb.fr/ (2011/03/09) Leading Web agency specialized in SEO and SOCIAL
+
+ * http://www.limousine-paris.fr/ (2011/03/09) Limousine Paris Chauffeur service
+
+ * http://www.ilanfreoua.com/ (2011/03/09) Ilan Freoua's Website
+
+ * http://www.bakchich.info/ (2008/09/06) New generation information website based in France, we encountered #155 but we still use EAccelerator with a ugly hack to prevent apache sigfault: this php extension is too powerful, we need it...
+
+
+
+ * http://www.bakchich.info/ (2008/09/06) New generation information website based in France, we encountered #155 but we still use EAccelerator with a ugly hack to prevent apache sigfault: this php extension is too powerful, we need it...
+
+ * http://77x.ru/ (2008/08/25) Web portal providing services to more that 5000 unique movies and cartoons.
+
+ * http://club.shelek.ru/ (2008/08/15) Russian programmer's portal. All sites on portal (MediaWiki 1.12.0, SMF 1.1.5 and few self-writen engines) supports eAccelerator for PHP speedup and data caching.
+
+* http://eshopes.com/ (2010/11/07) Ukrainian mattress shop. We use eaccelerator on our own server. CentOs 5.5+ Php 5.1+Apache.
+
+ * http://fly.ru/ (2010/09/22) Online airline and train ticket orders. Using eAccelerator+lighttpd. PHP 5.2.4.
+
+ * http://fiszkoteka.pl/ (2010/12/9)
+Electronic flashcard system (polish language version)
+
+ * http://linngo.net/ (2010/10/13) Web Albums - free photo sharing. Using eAccelerator / apache / Amazon S3 / PHP 5.3.3.
+
+ * http://1millionletters.com/ (2008/05/01) 1 Million Letters - Buy a word, link it to your site. Using eAccelerator w/ Apache 2.2.8, PHP 5.2.6 and FreeBSD!
+
+ * http://39ipol.org/ (2008/04/23)
+   Forum 39ipol.org powered by SMF 2.0 Beta 3 Public using eAccelerator.
+
+ * http://mohanjith.com (2008/07/20)
+   Web/software development services.
+
+* http://mohanjith.net (2008/03/05)
+   S.H.Mohanjith's personal web site and incubator for personal projects.
+
+* http://memoteque.com/ (2010/12/9)
+ Electronic flashcards system.
+
+* http://www.nyrup.it (2010/12/27)
+ PHP developers.
+
+* http://www.passivhusdesign.dk (2010/12/27)
+ Company site offering zero energy home entrepreneurship.
+
+ * http://www.plottershop.it (2011/01/14) Onlineshop for printers 
+
+ * http://www.mikronaushnik.com.ua/arenda-mikronaushnika.html (2011/01/14) аренда микронаушника
+
+ * http://www.plott.it (2011/01/14) Web portal for printers ecc.
+
+ * http://priyani.mohanjith.net (2008/03/05)
+   Priyani's Wordpress blog (in Sinhalese).
+
+ * http://www.smahu.com/ (2008/08/19) Web portal providing services to more that 5000 unique users daily [http://www.downtownbeirut.com/lb/Lebanon-Directory/Hotels.html Lebanon hotels] - [http://www.downtownbeirut.com/lb/Lebanon-Directory/Hotels/Beirut-Area.html hotels in beirut].
+
+ * http://www.snillo.it (2011/01/14) Shop for personalizing products t-shirts ecc. [http://www.snillo.it magliette personalizzate]
+
+ * http://zedomax.com/blog Wordpress blog using eAccelerated lowered server load by 5 times!  Zedomax is a blog about hacks, diys, and technologies.
+
+ * http://www.8sutun.com (2007/07/16)
+   8sutun is a leader in special cases in Turkey. So far it has published many important break-news about Turkish Privization Administration's malpractices and is the first site that predicted what will have been happened about Presidency election in 2007 May. 
+
+ * http://www.annuaire-artisans.com (2008/30/01)
+   French Website Craftman Directory - Annuaire des Artisans en France
+
+ * http://www.amazingthings.be (2011/02/01)
+   Belgian website service provider specialized in TYPO3
+
+* http://www.professay.com/ (2010/12/27) buy essays.
+
+ * http://www.advancedsitestats.com (2007/07/16)
+   Free web site stats, robot stats, page analysis and web uptime checker.
+
+* http://www.auto-ready.com (2008/02/05)
+  German premium car rent
+
+ * http://www.advfn.com/ (2006/08/03)
+   Advanced Financial Network, serves over 14 million dynamically generated page hits per day.
+
+ * http://www.aguntherphotography.com/ (2004)
+   Andre Gunther Photography, is a photo blog with galleries, technology reviews, tutorials and wallpapers.
+ 
+ * http://e-mp3s.eu/ (2007/12/03)
+   Music Downloads
+
+ * http://alanhaggai.ath.cx/ (2006/08/03)
+   The personal web site of Alan Haggai Alavi. It's a testing ground of different web technologies.
+
+ * http://www.alaunt.com (2007/05/06) - A free web browser game, fantasy concept, 3 different race to play with.
+
+ * http://www.allaboutcircuits.com - online textbook powered by eAccelerator, PHP5 and Lighttpd. (2007/10/12)
+
+ * http://www.AllSubs.org - It is not easy to host the movie subtitles site with the largest collection ( 600K+ subtitles ) on the Internet. Learning about eAccelerator and start using it allowed me to save 50% of the CPU power which means less money for me and more green for the world :-)
+ (2008/03/27)
+
+ * http://www.alltforforaldrar.se/ (2007/04/30)
+   Allt for Foraldrar is one of Sweden's leading community for parents. Allt for Foraldrar offers its members and visitors with innovative interactive services to help them through their daily lives. The community has a rich and broad content within pregnancy and a widely appreciated parental portal.
+
+ * http://www.animexx.de (2007/05/06)
+   Germany's biggest community for Anime- and Manga-fans. Around 3Mio. PIs per day, being served by 3 LAMP-servers altogether. An english is available at http://www.animexx.com
+
+ * http://www.apachelounge.com (2007/07/16)
+   Home for Apache 2 on Windows
+
+* http://www.colour-crash.com (2008/02/05)
+  Live Stream football Channel
+
+ * http://www.WrongPlanet.net Wrong Planet is a web community designed for individuals (and parents and doctors of those) with Asperger's Syndrome, Autism, ADHD, and other PDDs. We provide a forum, where members can communicate with each other, an article section, where members may read and submit essays or how-to guides about various subjects, and a chatroom for real-time communication with other Aspies. (2007/10/31)
+
+ * http://www.atpic.com (2006/12/20)
+   uses eAccelerator to serve the (X)HTML code generated by 40k lines of PHP5. Including the time of the socket creation to the Postgresql back-end, pages are still served 1.5 times faster. And better performance means ... less money spent on hardware. Thank you eAccelerator team!
+
+ * http://www.antiquegrandfatherclocks.com/ (2005)
+   Grandfather clocks site. Runs on Linux/PHP/Apache
+
+ * http://www.auotiger.de/ (2007/02/14)
+   Car market site from germany uses eAccelerator to speed up the complete system.
+
+ * http://www.avenueb.co.uk/ (2007/05/30)
+   A London based development company.
+
+* http://backlink-portal.com (2011/01/26) Backlink directory [http://backlink-portal.com Free High PR Backlinks Directory]
+
+ * http://www.bagthatpic.com (2007/05/16)
+   A leading image-hosting site.
+
+ * http://www.bearflix.com (2007/07/19) 
+   Free video downloads p2p software. Website and application backend are powered by eaccelerator. Millions of users and everything is flying!
+
+ * http://www.bejeweledonline.com (2011/01/24) 
+   Collection of the best free online Bejeweled and Match 3 games on this site, you can play Bejeweled 1, Bejeweled 2, The rise of Atlantis, Rome Puzzle and a lot more Bejeweled and Match 3 games.
+
+ * http://benchmarkreviews.com (2008/05/18)
+   Benchmark Reviews: Performance Computer Hardware Tests, Overclocking Guides, and Technology News for Enthusiasts.
+ 
+ * http://blog.bumsdiekuh.net/ (2007/05/11)
+   German Blog about things that really matter.
+ 
+ * http://blog.growing-media.de/ (2008/01/03)
+   German Blog about Opensource, TYPO3, Wordpress and private stuff
+
+ * http://www.bigsearch.ca/ (2006/12/26)
+   uses eAccelerator to speed up and reduce load on all PHP-coded pages.
+
+* http://www.gefickt.me (2009/05/05)
+  Englisch Webdesign Blog
+
+ * http://www.bookwish.org (2008/03/31)
+   Nonprofit providing reading relief for people in crisis. Powered by Drupal, uses eAccelerator.
+
+ * http://www.booyahhosting.com (2007/06/30)
+   Booyah! Web Hosting is committed to providing superior quality service, fast and friendly support at affordable pricing to businesses and individuals seeking quality shared or reseller web hosting solutions. 
+
+ * http://www.coom.ge/ (2007/06/09)
+   uses eAccelerator to speed up and reduce load on all PHP-coded pages.
+
+ * http://www.bodybuilding.com (2007/03/03)
+   All servers and subdomains use eaccelerator, and without it, we'd have to throw more hardware, and more hardware. http://forum.bodybuilding.com being on of the largest and most visited vBulletin forums has been made one of the best running by eaccelerator (even in php-cgi!).
+
+ * http://www.canadaka.net (2006/09/19)
+   Large Canadian news, content & forums site useing phpnuke with many custom modifications. Running on a windows Server using IIS6.
+
+ * http://www.cartrader24.com/ (2006/07/23)
+   CarTrader24.com - The Arab Car Market ist one of the leading car trading platform in the gulf region.
+
+ * http://www.carrieretijger.nl/ (2007/06/10) Dutch career website. The forum is based on vBulletin, a PHP application that makes heavy use of eAccelerator.
+
+ * http://www.cheapeuromobile.eu (2006/11/02)
+   Cheap Calls. We are moving ALL our secure & normal sites to new Faster servers thanks to eAccelerator + osCommerce in Apache/php/Linux !
+
+ * http://www.chiplist.com/ (2008/03/01)
+   Processor portal offering specs, news, roadmaps and more. Using eAccelerator now after being a happy MMCache user for ages.
+
+ * http://costaricaresortproperties.net/ - Using eAccelerator and SQLite for superfast page delivery. Properties and Rentals in the Pacific Coast of Costa Rica (Guanacaste). Cool place for couples and families. (2007/09/27)
+
+ * http://crazy.werd.ru (2007/03/28)
+   Large Russian blog. Video, images and text materials (20 Gb of contents per month). 300-600 on-line users.
+
+ * http://cruisersblog.de (2008/01/16)
+   Personal blog of Martin Eichenberg
+
+ * http://www.cyberciti.biz (2007/01/14) 
+   Linux sys admin site/blog offers frequent updates and insights about Linux sys admin work, tips, hacks and news.
+
+ * http://www.dadesiforum.com (2007/05/19)
+   A leading desi community portal catering to almost everything under the sun...
+
+ * http://www.deskconference.com (2008/01/11)
+   DeskConference provides an easy way for persons to hold a conference in real time by sharing your desktop across     the internet with users across the world. The only software required is the web browser with no proprietary plugins to install. The meeting host can relinquish control to any of the meeting participants to take control of his/her desktop over the web. It is a free service with great reliability but undertake no liability.
+
+ * http://www.destinia.com (2006/11/24)
+   Spain's leading travel reservation web. We have reduced server load with eaccelerator
+
+ * http://www.devcon5.cc/ (2006/09/02)
+   DevCon5 Network - One of the biggest community platforms for Austrians
+
+ * http://www.diabetestracker.org A free online tool for tracking diabetes test results for better health (2007/12/04)
+
+ * http://www.differencegames.net (2011/01/24) 
+   On this site you can play the best online Difference Games. Can you spot the Differences between 2 pictures, images or photos? 
+
+ * http://diginights.com/ (2006/12/25)
+   Popular nightlife Portal in South Germany (Heilbronn). Running on 2 Debian Servers with Apache 2.0 and PHP 5.1. eAccelerator does a very good Job in serving the complete page with Adserver and especially the heavily utilized board.
+
+ * http://www.digitaldruck-centrum.de/ (2010/08/17) Printing company in Germany. We use eAccelerator to speed up our sites!
+
+ * http://www.divinelighting.com/ (2008/1/24)
+   Wholesale and retail of theatrical lighting supplies.  LED lighting, lamps, bulbs, like MSD 250/2, HTI 575/2, and HTI 150/152.
+
+ * http://www.dogon-guide.com/ (2006/12/10)
+   our server is very old and slow, so eaccelerator makes a big difference
+
+ * http://www.domaincity.co.uk/ (2005/01/29)
+   Andrew Hutchings - Linux Guru - Just a quick message to say we are now using eaccelerator as a replacement for mmcache on 2 of our 3 node round robin clusters, 2.5million hits per day.  We will be doubling this in the next few week, as well as implementing new clusters.
+
+ * http://www.domainnamesoup.com (2007/07/16)
+   Domain Name Generator
+
+ * http://www.duvadevelopment.se (2007/07/18)
+   Swedish company which offers eAccelerator in their hosting service.
+
+ * http://envicon.de (2008/08/26)
+   Web and Mobile Software development services.
+  
+ * http://www.easymedia.ro (2008/10/27)
+   Shared and dedicated hosting services (LAMP) accelerated by eAccelerator.
+
+ * http://www.extrabrand.ru (2008/06/20) 
+   Russian branding company Extrabrand which use eAccelerator in their projects.
+
+ * http://www.ElectronicMusicS.com (2008/01/23) 
+   Electronic Music portal (with eAccelerator 0.9.5.2) Electronica & Electronic Music : MP3s & Polyphonic MIDi Ringtones - Acid Jazz, Alternative, Ambient, Big Beat, Chill Out, Cosmic, Downtempo, Electro Funk, Electroclash, Experimental, Game Music, I.D.M., Lounge, Noise, Progressive, Techno, Trance, Trip Hop
+
+ * http://www.ets-online.de/ (2005/02/07)
+   Denny Reeh - System Developer - The e/t/s didactic media provides an elearning server (Distance Learning System) written in PHP. We are hosting the systems for our customers mainly by ourself. So we have 5 live-servers (freebsd, apache2, php4, eaccelerator) with 5.5 million hits per month. First without eAccelerator we should have installed more servers for good performance and secondly we improve the customer convenience by quartering the medium response time of a script.
+
+ * http://www.ewonline.net/ (2007/01/10)
+   An Emma Watson fan site running on a dedicated linux server with eAccelerator. This has allowed us to run on our existing hardware without having to upgrade and has dramatically reduced php execution times.
+
+ * http://www.flirt.ro - Dating/Flirting site for Romanian lovers (includes translations in several other languages) (2007/08/16)
+
+ * http://www.freeware-archiv.de/ (2007/04/02)
+   German-language software download portal with several thousands of visitors each day. eAccelerator saved us from purchasing another server, which is good for the users, good for our bottom line and good for mother nature. 
+
+ * http://www.freewarenetz.de/ (2010/10/14)
+   A German Freeware Download site, that use eAccelerator more than 3 years. 
+
+ * http://www.gamelibrary.org (2008/01/30)
+   You can buy video & computer games and software titles. You can also download free abandonware games.
+
+ * http://www.gamesonly.net (2009/01/15)
+   Play online flash games
+
+ * http://geekosphere.org (2007/07/24) 
+   linux geeks playing with irc, gentoo, debian and everything that's fun.  
+
+ * http://www.gfx-sector.de (2008/09/07) 
+   German graphics community with many Photoshop tutorials and other ressources. Using eAccelerator.
+
+ * http://goldlatch.com Matches people offering services with those needing them and then provides a forum for them to communicate and negotiate. (2007/10/31)
+
+ * http://www.handyfux24.de/ (2007/05/16)
+   We use around 800 classes that required around one second and 40 MB memory usage for all the includes. eAccelerator lowered it to less 0.1 second and 2 MB memory usage.  
+
+ * http://www.ibanrechner.de/ (2006/10/18)
+   Calculates or validates IBANs ([http://en.wikipedia.org/wiki/IBAN International Bank Account Numbers]) for German, Spanish, French, Greek, Austrian, or Belgian bank accounts.
+
+ * http://www.innoarticles.com/ (2006/09/20)
+   A site with a different approach to articles for the general public. It makes extensive use of php (with eaccelerator) for both its templating and its backend.
+
+ * http://www.ipsure.com/ (2010/09/30)
+   ICT knowledge base.
+
+ * http://www.italy-villas.net/ (2007/05/27)
+   Offering villas for rent in Italy. Over2500 villa, apartments and farmhouses for rent. Advanced search feature and online booking.
+
+ * http://www.jlaforums.com/ (2007/04/02)
+   7.5 million topics, 300,000 pictures, huge multimedia section running on a PHPBB with Windows Server 2003, IIS6 and PHP 4.4.6.
+
+ * http://www.kmle.com (2010/01/10)
+   English medical dictionary, terminology, abbreviations search engine. php + eacclerator on 32 bit CentOS.
+
+ * http://www.kmle.co.kr/ (2010/01/10)
+   Korean medical dictionary, terminology, abbreviations search engine. 3 million searches per month using php + eacclerator on 64 bit CentOS.
+
+ * http://www.godwriting.org/ (2007/07/23)
+   Running eAccelerator on a Centos vps server to speed up this wordpress spiritual blog. The site does not receive large amounts of traffic as yet, but we noticed an immediate improvement in page load times.
+
+ * http://www.gorgoyle.com/ (2005/08/03)
+   Gorgoyle.com is Yet Another Debian Personal Server with just a few lost Internet wanderers passing by, powered by a glorious Celeron 433 that needed some fresh air... With eAccelerator the result is quite impressive: users say the server speed is now 10000% higher (no joke!) So thank you all and keep up the good work!!!
+   Server: eAccelerator 0.9.5 beta 1 Apache/2.0.55 (Debian) mod_python/3.1.3 Python/2.3.5 PHP/4.4.2-1 mod_ssl/2.0.55 OpenSSL/0.9.8a mod_perl/2.0.2 
+
+ * http://www.gtcentury.com/ - A marketing company which using eAccelerator (2008/03/15)
+ 
+ * http://www.hategetsmeoff.com/ - A blog by an American atheist stuck in the wasteland known as the bible belt. Running eAccelerator w/ Wordpress. (2008/01/15)
+
+ * http://www.handballkreis-koeln-rheinberg.de/ Der Handballkreis Köln/Rheinberg informiert über Vorstand, Termine und aktuelles Geschehen. (2010/11/02)
+
+ * http://www.hdro-mobs.de/ - Website about mobs and the optimal damage type in Lord of the Rings: Online. (2008/05/14)
+
+ * http://www.heavenletters.org/ (2007/07/23)
+   Running eAccelerator on a Centos vps server to give this Drupal 5.0 setup a little more oomph and it did! It's a community spiritual website that is growing quickly and they requrie all the optimisation possible to keep the site snappy with modest server resources.
+
+ * http://www.jeja.pl - Page with jokes, texts, films and others funny stuffs. E-accelerator give us more power! (2007/11/17)
+
+ * http://www.kausche-beach.de/ (2007/06/20)
+   Running eAccelerator on a small Gentoo vserver with Apache 2.0.58 and PHP 5.2.1. The speedup for the Joomla CMS is really great!
+
+ * http://www.kavos-guide.gr/ (2008/02/27)
+   Running eaccelerator to speed up our travel guide to corfu, kavos, greece. It works great!
+
+ * http://www.kizum.com/ (2004/01/01)
+   kizuM is a music site for autoprod, time-stamping and promotion. There is a lot of automated things for music transformation, and some pages were quite long to reach. With eaccelerator (and turk before), it's getting a lot lighter and quicker. Thanks !
+
+ * http://www.koelsch-woerterbuch.de (2008/10/27) Dictionary of the germen dialect "Kolsch"
+
+ * http://www.koofoo.com (2007/12/18) 
+   Koofoo is a new search engine operated by Koofoo LLC.
+
+ * http://www.lampadacrm.com.br/ (2006/08/24)
+   Lampada CRM is an Open Source Integrator and SugarCRM specialist. We use eAccelerator to speed up SugarCRM and it works very well. Great software!
+
+ * http://www.lancelots.nl/ (2007/06/10) Dutch website for freelancers. The forum is based on vBulletin, a PHP application that makes heavy use of eAccelerator.
+
+ * http://www.lavaplace.com (2009/10/15)
+   International dating service featuring personals from USA, Canada, Russia, Australia, UK, Belgium, Norway and beyond. Serving over 1,000,000 page impressions per day using PHP & eAccelerator.
+
+ * http://www.leren.nl/ (2007/06/10) Dutch educational website, built around custom PHP scripts that eAccelerator accelerates quite well.
+
+ * http://www.letsplayforums.com/ (2007/05/25) Let's Play Forums is dedicated to several online games. We use eAccelerator to speed up our forums, and in return, it does in fact speed it up almost 10 times more than regular. Good work on this software! :)
+
+ * http://www.lddb.com/ - The LaserDisc Database: Collections, Wishlists, Marketplace and more! (LD/CED/VHD focused) (2007/10/20)
+
+ * http://www.longstayers.com/ Condos, Apartments, Houses and Villas for rent in Thailand (2010/11/02)
+
+ * http://www.lostsouls.org/ (2007/04/27)
+   lostsouls.org is the Web site for Lost Souls MUD, a text-based multiplayer online game in continuous operation since 1990.
+
+ * http://www.luventicus.org/ (2006/09/07)
+   The website of The Luventicus Academy, a society of scholars from Rosario (Argentinian Capital of Culture) who study the fundamentals and philosophy of science. We use eAccelerator on our two webservers to hasten the impression of the pages created by our own content management system (Luventicus CMS).
+
+ * http://www.mafia-inc.de/ (2005/05/24)
+   The Mafia-Incorporated is a succesfull Browser game with around 2.500.000 page impressions each day and over 5000 users. Server: PHP Version 4.3.10-9, eAccelerator 0.9.2a, Debian , Apache 2.0.53
+
+ * http://www.makemebelieve.com Make Believe Creative - A creative print and web design agency (2008/04/14). 
+    Site is PHP/AJAX driven and includes lots of mini galleries and loads noticeably faster after installing eaccelerator.
+
+ * http://www.mapwindow.org Open source GIS software package for Windows (2007/12/04)
+
+ * http://www.matuschek.net/ (2006/11/12)
+   A private website that uses Typo3 and eAccelerator.
+
+ * http://www.media-mags.com (2007/07/01)
+   A french website continuously offering news and reviews about video games, anime, comics, dvd end TV series.
+
+ * http://www.medstudentadvisors.com/ (2007/07/23)
+    MSA has a Drupal 4.7 installation and is hosted on a VPS with Centos, php 4.2. Although relatively low traffic site, the speed increase in page loads was immediately noticeable.
+
+ * http://www.mojahmedia.net/ (2007/07/23)
+    Project management site for a non-profit webdevelopment organisation in Argentina. Uses alot of AJAX for the project management interface, which was built on Drupal 5.1. Centos and VPS account with huge performance improvement after eAccelerator was installed.
+
+ * http://www.mondespersistants.com/ (2005/01/07)
+    An other game oriented french website with 6 000 000 pageloads monthly. http://guildes.mondespersistants.com is a full PHP5 oo development. Theses websites are running under freebsd / apache 1.3 / php 5.0.3 / eaccelerator 0.9.2
+
+ * http://www.moviemaze.de/ (2005/12/09)
+   Markus Ostertag - Movie Maze is a large german online-magazine with trailer, wallpaper, reviews, news and much more. Currently we use three servers (Suse & Debian with Apache 2, PHP4) with eAccelerator and provide more than 3TB data to ~1 Mio. users each month.
+
+ * http://www.moviez.to/ (2008/08/09)
+   German Movie Download Page with ~0,5Mio. users each month - we had a large server load, then we used eAccelerator and increased the performance to a higher level :-)
+
+ * http://www.mp3s.pl/ (2008/03/22)
+   Free file search engine
+
+ * http://www.mundobip.com/ (2007/03/28)
+   MundoBIP is a Spanish computer forum/portal, that have ocassionally a big traffic. Eaccelerator, is the difference, between maintain or have an overload. We use PHP 5.2.1, Apache 2.2.4 and eAccelerator 0.9.5, under a Ubuntu Dapper distribution.
+
+ * http://www.mundopt.com/ (2008/01/01)
+   Portuguese Open Directory Project.
+
+ * http://www.myintervals.com/ (2006/12/05)
+   Intervals is a web-based (PHP | PostgreSQL) subscription service built by ([http://www.pelagodesign.com Pelago]).  Intervals is streamlined task, time and project management for service based businesses that need to track their hours and learn where they go.
+
+ * http://www.mysterhk.com/gallery2/main.php (2007/05/15)
+   Personal dedicated webserver using gallery2 with eaccelerator.
+
+ * http://www.mystreet.com (2007/05/20)
+   MyStreet is a community and on-line neighborhood watch website for reporting local crime.
+
+ * http://www.3d-max.ru (2008/09/23)
+   Personal portfolio of Roman B. Uses eAccelerator and Memcache.
+
+ * http://www.mysubtitles.com (2007/12/18)
+   Having '''one of the biggest movie subtitles sites''' on the Internet averaging '''50,000 uniques/day''' means a lot of traffic and a lot of computing power. I used to have a ''Quad Cpu'', a solution that was rather expensive. Anyway, after optimizing the DB a little and adding eAccelerator now I am able to host the same site on a ''dual processor'' server thus not only reducing my costs but also offering my visitors a better experience.
+
+ * http://www.neopets.com/ (2007/02/27)
+   As the largest website in the world targeted towards kids, we do well over 100million page views per day and upwards of 4billion page views per month. With about 500MB of PHP source code, there is no way we could operate without the performance that eAccelerator has offered us.
+
+ * http://www.neopoet.com (2008/02/21)
+  Neopoet is the web's largest self-governing online poetry community.
+
+ * http://www.netlobo.com/ (2008/10/14)
+  Netlobo.com has a large collection of articles about many different topics including web development, linux, electronics, etc.
+
+ * http://www.NewAgeMusicS.com (2008/01/23) 
+   New Age Music portal (with eAccelerator v0.9.5.2) New Age & World Music & Electronica : MP3s & Polyphonic MIDi Ringtones - Acoustic, Celtic, Classic, Easy Listening, Folk, Gregorian, Instrumental, Minimalism - Space Music - Alternative, Ambient, Chill Out, Cosmic, Downbeat, Experimental, Lounge, Trip Hop
+
+ * http://www.nfinformatique.ch We do host some of our client's websites, be do not try to have a large amount of clients. (2007/12/18)
+
+ * http://www.novobr.com/ (2008/02/01)
+   Brazil Open Directory project.
+
+ * http://ogarena.es (2010/12/30)
+   Browser game about space, ships etc 
+
+ * http://www.onlinepools.com (2006/10/19)
+   Onlinepools is a website that gives you the ability to manage your office hockey pool online.  Written in PHP 5 with apache 1.3, mysql 5.0 and eaccelerator 0.95.   Eaccelerator gave us a huge boost in performance and we were able to handle the huge traffic spike for the 2006 playoffs.  
+
+ * http://www.partyvibe.com (2006/10/19)
+   This website has free games, mp3s and movies on offer to play or download. Also available a forum, calendar and chat room.
+
+ * http://www.passion-piercing.fr/ (2006/21/11)
+   OSCommerce based website, improved with Ajax navigation menu, Gentoo + apache + php 5 + eAccelerator.
+
+ * http://www.paultan.org/ (2007/3/27)
+   A blog on the Malaysian and international automotive industry. Includes test drives, reviews, previews, motoring tech articles and automobile howtos.
+ 
+ 
+ * http://www.preventivoassicurazione-auto.it/ (2007/3/27)
+   OSCommerce based website, improved with Ajax navigation menu, Gentoo + apache + php 5 + eAccelerator.
+
+ * http://www.pc-treiber.net/ (2006/13/12)
+   German Woltlab Burning Board based Community about Hard- and Software; Apache2 + php 5.2 + eAccelerator Snapshot.
+
+ * http://www.pc-community24.de/ (2008/01/30)
+   German PC-Community running Drupal with its own Counter-Strike Source Server, hope to reduce server load with eAccelerator :) ; Debian etch, Apache2 + php5.2.0 + eAccelerator Snapshot.
+
+ * http://www.photocollage.net/ (2011/01/24)
+   Create online photo collages.
+
+ * http://www.pinballgames.net/ (2011/01/24)
+   Collection of the best free online Pinball Games. Games include Pinboladia, Pinball King, Extreme Pinball, 7up pinball, Western Pepsi Pinball and many more Free Online Pinball Games. 
+
+ * http://prixola.com/ (2010/12/29)
+   Prixola is a french price comparison website running on Nginx + Apache2 + php5 + eAccelerator.
+
+ * http://www.profileheaven.com/ (2006/19/08)
+   Profileheaven is a medium size social network site with extensive use of php for message systems, profiles, forums and much more.  We have five servers, RHEL 4 with apache 2 and PHP 5.1.  We use eAccelerator on our two front-end web servers and provide more than 6TB of data in  ~80 000 000 Million page views a month.
+
+ * http://www.ProgressiveRockS.com (2008/01/23) 
+   Progressive Music portal (with eAccelerator 0.9.5.2) Progressive Music & Classic Rock : MP3s & Polyphonic MIDi Ringtones - Avant-Prog, Progressive Electronic, Instrumental, Progressive Jazz, Krautrock, Prog Metal, Neo-Prog, New Prog, Psychedelic, Prog Rock, RiO Rock-In-Opposition, Space Rock, Symphonic Rock
+
+ * http://publick.net/ (2007/28/06)
+   IT Consulting Services, Vienna/Austria.
+
+ * http://www.puxaki.com.br/ (2006/09/18)
+   Big brazilian downloads search engine.
+
+ * http://www.quadracom.de/ (2007/01/09)
+   Website of a german internet agency powered by TYPO3 CMS. eAccelerator is used to improve overall server performance, especially for a data warehouse demo (http://intire.quadracom.de) which works on huge (~ 2GB MySQL database) amounts of data.
+
+ * http://www.real-fans.de/ (2010/10/28) German Celebrity News and Gossip Website using eAccelerator
+
+ * http://www.riverofinnocents.com/ (2008/05/16)
+   River of Innocents: To Free the Slaves.  River of Innocents is a modern-day Uncle Tom's Cabin meant to raise awareness about the millions of people held in slavery today.  We use eAccelerator to speed our page load times.
+
+ * http://www.rtvslo.si (2005/01/04)
+   The Slovenian National RTV Station and its news/misc portal with forums. Over 3500 users and more than 37000 forum messages in a year. Two round-robin servers for the masses, and an administrator server. 6 000 000 pageloads monthly.
+
+ * http://www.saatchi-gallery.co.uk (2006/09/15)
+   This site is all about art. Biggest art portal on the net have more then 12,000 artist and more then 500 videos as of today which is growing every day. Getting more then one million hits per day.
+
+ * http://www.safenet.se (2008/02/03)
+   A Swedish hosting company established in 2005. eAccelerator speeds up our customers PHP websites!
+
+ * http://www.sellmyretro.com (2010/11/19)
+   A trading platform for retro and vintage computers and electronics.
+
+* http://www.subitoforex.it (2010/11/19)
+   A trading platform for Forex Market and More.
+
+ * http://forum.scanlover.com (2007/05/09)
+   vBulletin forum for asian beauty appreciation. 10 million pages a month, thanks eaccelerator for reducing our server load!
+
+ * http://www.shroomery.org/ (2006/03/28) 
+   A site about mushrooms and mycology, serving 20,000,000 pages per month. Web and database server are identical dual 64-bit Xeons with 4GB and SCSI RAID5 running Gentoo. eAccelerator help keep our page generation time under .1 second!
+
+ * http://www.siam7.com/ Exclusive streetwear and trendy accessoires  (2010/11/02)
+
+ * http://www.smartftp.com/ (2008/06/21) 
+   SmartFTP - The developers of the popular FTP client.
+
+ * http://www.sourceforge.net/ (2005/04/25)
+    !SourceForge.net is the world's largest Open Source software development web site, hosting more than 100,000 projects and over 1,000,000 registered users with a centralized resource for managing projects, issues, communications, and code. !SourceForge.net has the largest repository of Open Source code and applications available on the Internet, and hosts more Open Source development products than any other site or network worldwide. !SourceForge.net provides a wide variety of services to projects we host, and to the Open Source community.
+    eAccelerator is used on the webserver cluster for their frontpage.
+
+ * http://www.spaboom.com/ (2007/08/02)
+   !SpaBoom helps spas take full advantage of their websites by providing instant online gift certificate functionality and management, appointment requests and dynamic website design. Simply put, we’re here to make your website work as hard as you do to build your business and boost your bottom line. (B2B)
+
+ * http://www.spacecom.com.br/ (2008/10/01)
+   Spacecom is a telecommunications and remote monitoring company located in Brazil. All web-based systems are running with eAccelerator.
+
+ * http://www.spaemergency.com/ (2007/08/02)
+   Spa Emergency is the answer to "Where will I ever find the perfect spa gift certificate at the last minute?" A nationwide directory, Spa Emergency makes it easy for consumers to purchase instant online gift certificates, 24/7/365. Consumers achieve instant gratification, spas sign up for free and save time hand processing old fashioned gift certificates, and they're paid at time of purchase -- no waiting for delayed payment on redeemed gift certificates. (B2C)
+ 
+ * http://www.speedtracker.de (2007/07/24) 
+   Our Tracker-Systemsare running with eaccelerator with a very good performance. The Serverload is lower with using eaccelerator.
+  
+ * http://www.standvirtual.com/ (2007/02/14)
+   The biggest car market in Portugal with nearly 1 Million page views per day.
+
+ * http://www.stonecrestfurniture.com (2008/04/23)
+   We use eaccelerator with OScommerce to significantly improve performance.
+
+ * http://www.StudentsReview.com (2007/08/04)
+   StudentsReview is the largest provider of information and insight to prospective college students.  With an enormous growth rate and over 20,000 visitors/day, eAccelerator took our server load down from 100% to 25%, allowing us to handle (3x) more visitors easily without having to add additional servers and maintenance costs. 
+
+ * http://www.surfinglifestore.com (2007/07/16)
+   Using eAccelerator since 2005, Online UK surf store for Quiksilver, Ripcurl, Billabong and many more.
+
+ * http://www.sunnyrentals.com (2010/02/24)
+   We use eAccelerator to help guests from the whole world to find holiday rentals and help owners to advertise their properties.
+
+ * http://tails.kicks-ass.net/ (2007/01/13)
+   A growing Sonic The Hedgehog fan website, our forum has started to hold itself back as we code in more complex functions. Putting eAccelerator in has really sped it back up. Many kudos to you all!
+
+ * http://tasvideos.org/ (2007/02/11)
+    A tool-assisted console game speedrunning community and wiki. Serves around 100k hits daily.
+
+ * http://www.telescopeoutdoor.com/ (2008/04/23)
+    We use eaccelerator with Magento Commerce to speed things up quite a bit!
+
+ * http://www.therockerscabin.com/ (2006/10/29)
+    A Blog and Forum community dedicated to Rock n' Roll.
+
+ * http://www.toxzik.com - American company that sells funny and offensive t-shirts. Running eAccelerator on FreeBSD! (2008/01/15)
+
+ * http://translatica.pl - Polish-English, Polish-Russian and more translation directions in an online translator Translatica, professional translation agency pwn.pl Translation Centre, great PWN dictionaries, e-learning (including blended learning) site! (2007/10/05)
+
+ * http://www.tscholars.com/ (2006/12/10)
+    Connecting scholars. A community site for students and educators. Served over 2 millions unique visitors since October, 2004. Used Fedora Core 4 + Apache + Php 5 + MySQL 4 + eAccelerator.
+
+ * http://www.tuscany-villas.it/ (2007/05/26)
+   Tuscany Villas for rent in all the popular tourist destinations including Florence, Chianti, Siena, Lucca and more. Online booking and availability.
+
+ * http://www.tradingonline-vincente.com (2008/01/23) 
+
+   Portal Tutorial On-Line (with eAccelerator v0.9.5.2): Articles, e-Books, Bookstore, Curriculum, Directory, Education, Electronic, Emulation, Free Software, Handhelds, Hardwares, Institutes, MultiMedia, NetWorks, IT News, Online Games, Security, Softwares, Source Codes, Systems, Technologies, Unix, Webmasters
+
+ * http://www.TOL.pro.br (2008/01/23) 
+   Portal Tutorial On-Line ( in Portuguese ) : Artigos, Apostilas, Codigos Fonte, Diretorio de Sites, Educacao, Eletronica, Empregos, Emulacao, Hardwares, Institutos, Jogos Online, Linux, Livraria, MultiMidia, Noticias de TI, Portateis, Redes, Seguranca, Sistemas, Software Livre, Softwares, Webmasters
+
+ * http://www.uoforums.com/ (2006/07/26)
+    UOForums.com - A vibrant, growing community for Ultima Online players.
+ 
+ * http://www.upick.de/ (2006/11/05)
+    A german price comparison site for PC hardware, TFT Monitors, Laserprinters... Preisvergleich fur PC-Hardware, TFTs, Laserdrucker...
+
+ * http://www.unfinishedman.com (2011/02/23) - Online Mens' Blog dealing with all things entertainment related, and becoming a finished man. 
+
+ * http://www.info-radevormwald.de/ (2007/02/10) Daily Online Newspaper for Radevormwald and the Oberberg area. Local news, sports, business, politics and other sections.
+
+ * http://www.wanderingidea.com -- Software and web design consulting services (2007/12/04)
+
+ * http://wassi.growing-media.de/ (2008/01/03)
+   German private website of Markus Waskowski
+
+* http://when-money-makes-money.com (2011/01/19) Forex edu, indicators and expert advisors. [http://when-money-makes-money.com Metatrader Indicators and Expert advisors]
+
+ * http://www.wikitree.org/ (20070331) the freely-edited wiki ancestry of humankind.
+
+ * http://www.wiki-mirror.us/ (2007/04/08) A wikipedia mirror.
+
+ * http://www.wmaps.hu/ (2008/01/22) -- Weather forecasts on Google Maps.
+
+ * http://www.xmarket.hu/ (2008/01/22) --  XMarket Bt's homepage. Our company developing Drupal based web sites and special databases. We running Ubuntu 7.10 with eaccelerator to speed up.
+
+ * http://www.zetraveldeals.co.uk (2008/03/19)
+   Travels deals shopbot
+
+ * http://www.urlaubswerk.de/ (2008/04/17) Lastminute travel engine
+
+ * http://brasil-web.de.de/ (2008/05/20) German Website about Brasil. vBulletin powered Forum can be found under: http://brasil-web.de.de/forum/
+
+
+== Companies offering hosting with eAccelerator enabled ==
+
+ * http://hostimvse.ru (2010/10/14) - Russian hosting company. Servers location in Russia, Ukraine and Germany. Support speeking by english and russian. We hosting any projects, and for every we using eAccelerator/memcached/PHP5 FastCGI.
+
+ * http://www.click-media.gr (2008/02/27) - Web hosting in Greece, based in Athens. All sites are powered by Eaccelerator by default.
+
+ * http://www.design-services.us (2007/05/01)- high risk hosting, and data security. Daily backups provided for free, also offering IRC services
+
+ * http://www.flyhigh.net (2006/01/02)- high speed hosting, eAccelerator enabled, memcached enabled for forum hosting, ffmpeg and anything else by client request
+  
+ * http://www.devcon.cc (2006/09/02) Provides internet services, webhosting packages and dedicated servers based on Xen - exzellent price for exzellent services & products
+
+ * http://www.dominios.net (2006/11/24) Spanish web hosting and registration company
+
+ * http://www.e3b.org (2007/11/03) '''Free web hosting''' company based in Canada. We do not impose pub on our client's pages ! eAccelerator is enabled by default for all our clients (~2000)
+
+ * http://extremebittorrent.com (2008/01/08)
+   We provide resources for boosting BitTorrent download & upload speed. We are using eAccelerator on our server, and it rocks!
+
+ * http://www.fatbear.com (2007/06/16) '''AFFORDABLE''' quality website design, hosting, high-quality e-commerce, printing, toll-free numbers and more.  In short, everything you need to get started or Get Noticed on the internet.  All for less!  Headquartered in California.  Fat Bear means Abundance for your Bearish Budget!  FREE HOSTING for every design project!
+
+ * http://www.freehosting.com.hk (2007/12/20)
+   Provide free web hosting services in Hong Kong.
+
+ * http://www.hostmedic.com (2007/05/20) Web hosting
+
+ * http://www.hostrefugee.com (2007/05/25) HostRefugee - High Quality PHP5/PHP4 Web Hosting (Single/Reseller)
+
+ * [http://www.ihost-mm.net iHost Myanmar Web Hosting] offers super fast web hosting using eAccelerator for Myanmar and S.E. Asia.
+
+ * http://www.infinitetech.in - Provides offshore web hosting via shared cPanel, WHM reseller plans and virtual private servers which are perfect for private sites, personal sites, business sites, ecommerce sites, etc. (2007/09/08)
+
+ * http://lylix.net/ (2006/04/29) Offering webhosting w/ Apache/2.0.55, PHP 5.0.5, and eAccelerator 0.9.5 beta1 on Gentoo Linux servers.  Also a provider of quality [http://lylix.net/ Virtual Private Server (VPS)] hosting, including 32 and 64-bit platforms.  Most VPS images have a pre-installed LAMP environment w/ eAccelerator installed and configured.
+
+ * http://www.nethub.com.hk (2007/12/18)
+   Quality Web Hosting Provider, provides free / business / personal web hosting, VPS / VDS, dedicated server, domain registration, server colocation, web design, web development services.
+
+ * http://www.thelounge.net/ We use eaccelerator on our own servers with shared hosting for our clients also as for internal services. (2007/11/13)
+
+ * http://www.riccabona.info/ - We use eAccelerator on our own Servers as well as on some customers servers, and it's great! (2007/09/17)
+
+ * http://www.zabec.net/ - Slovenian hosting provide with eAccelerator enabled servers
+
+ * http://ro.offsidebet.com/ro-RO/netent_splash - casino online
+== Companies offering commercial support ==
+ 

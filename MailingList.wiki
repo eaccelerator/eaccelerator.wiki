@@ -1,0 +1,16 @@
+
+= Mailing lists =
+----
+== Users Mailing list ==
+=== Dear Users, if you have a problem, do not open a ticket immediatly, please take some times to search into the website or in the mailing list, THANKS IN ADVANCE ! ===
+  * Use this:
+    * To ask for help
+    * To ask questions 
+    * If you think you found a bug but you don't have any backtrace or you can't reproduce the bug[[BR]][[BR]]
+  * Start here: [http://groups.google.com/group/eaccelerator eAccelerator Users mailing list] 
+----
+== Announcements Mailing list ==
+  * Usage :
+    * eAccelerator releases announcement
+    * To subscribe/unsubscribe, please go take a look at the page below, and click "Subscribe to new releases"[[BR]][[BR]]
+  * Start here: http://freshmeat.net/projects/eaccelerator/

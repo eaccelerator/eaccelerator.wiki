@@ -1,0 +1,26 @@
+= Release 0.9.5.3 =
+
+Changes in this version (from 0.9.5.2)
+  * Remove an unlock statement that shouldn't be there. This should fix the problems reported in #232 and a lot of related bugs. Thanks to Terry Duncan for the fix!
+
+As always all patches and help are more than welcome.
+
+When filing bugs against this release, remember to choose version 0.9.5!
+
+== Download ==
+
+You can download this release from http://bart.eaccelerator.net/source/0.9.5.3/
+
+The SHA1 hashes are:
+{{{
+6671a105497f41c4e93e0b84da516b72df159fc5  eaccelerator-0.9.5.3.tar.bz2
+3aa49f8dd48e77f8f9b92b62f66efd70f5849fef  eaccelerator-0.9.5.3.zip
+}}}
+
+== Changelog ==
+
+This changelog is since the latest stable release 0.9.5.2:
+2008-05-18  Bart Vanbrabant <bart.vanbrabant at zoeloelip.be>
+ * Add patch from ticket 232: removes an unlock that isn't needed there.
+ * Bump version
+

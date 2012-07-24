@@ -1,0 +1,9 @@
+
+= Download latest development snapshot = 
+
+ * You can download a snapshot of the latest SVN repository revision [http://snapshots.eaccelerator.net here]
+ * Instructions for installation from source are [wiki:InstallFromSource here]
+
+= Download latest stable release = 
+
+ * For official releases, please refer to the [http://eaccelerator.net/ home page]

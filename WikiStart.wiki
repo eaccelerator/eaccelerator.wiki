@@ -1,0 +1,59 @@
+= Welcome to the eAccelerator project. = 
+
+== Description ==
+
+eAccelerator is a free open-source PHP accelerator & optimizer. It increases the performance  of  PHP  scripts  by caching them in their compiled state, so that the overhead of  compiling  is  almost completely eliminated. It also optimizes  scripts  to speed  up their execution. eAccelerator typically reduces server load and increases  the speed of your PHP code by 1-10 times.
+
+eAccelerator was born in December 2004 as a fork of the [http://sourceforge.net/projects/turck-mmcache Turck MMCache] project. Turck MMCache was created by Dmitry Stogov and much of the eAccelerator code is still based on his work.
+
+eAccelerator stores compiled PHP scripts in shared memory  and  executes  code directly from it. It creates  locks  only  for a short  time,  while  searching for a compiled PHP script in the cache, so one script can be executed simultaneously by several engines. Files that can't fit in shared memory are cached  on  disk only.
+
+The latest release, '''0.9.6.1''', features support for PHP 5.3 and also works with PHP 5.1 and 5.2. The previous 0.9.5 branch supports PHP 4 and all PHP 5 releases including 5.2. In older releases, the encoder will only work with PHP versions from the 4.x.x branch.
+
+== Contribute ==
+
+All help is welcome. Spambots have taken over this Trac, so all edit and create operations on the wiki and the ticketing system require you to register. After you register you'll have permission to perform these actions.
+
+{{{
+#!html
+<!--<a href="http://sourceforge.net/donate/index.php?group_id=122249" target="donate"><img src="/chrome/site/project-support.jpg" width="88" height="32" border="0" alt="Support This Project" /></a>&nbsp;<a href="http://sourceforge.net"><img src="https://sourceforge.net/sflogo.php?group_id=122249&amp;type=1" width="88" height="31" border="0" alt="SourceForge.net Logo" /></a>-->
+}}}
+
+== Releases ==
+ * [wiki:Release-0.9.6.1] - 2010/05/31
+ * [wiki:Release-0.9.6] - 2010/02/04
+ * [wiki:Release-0.9.6-rc2] - 2010/01/26
+ * [wiki:Release-0.9.6-rc1] - 2009/07/15
+ * [wiki:Release-0.9.5.3] - 2008/05/18
+ * [wiki:Release-0.9.5.2] - 2007/09/03
+ * [wiki:Release-0.9.5.1] - 2007/05/06
+ * [wiki:Release-0.9.5] - 2006/10/11
+ * [wiki:Release-0.9.5-rc1] - 2006/07/25
+ * [wiki:Release-0.9.5-beta2] - 2006/04/11
+ * [wiki:Release-0.9.5-beta1] - 2006/02/15
+ * [wiki:Release-0.9.4] - 2006/02/15
+
+== Source code ==
+ * [wiki:Snapshots eAccelerator cvs/svn snapshots]
+ * [wiki:SvnAccess Subversion Repository Access]
+
+== Documentation ==
+
+ * [wiki:InstallFromSource Installing from source]
+ * [wiki:InstallFromBinary Binary install]
+ * [wiki:Settings Ini settings]
+ * [wiki:TroubleShooting Troubleshoot eAccelerator]
+ * [wiki:Faq Faq]
+ * [http://bart.eaccelerator.net/doc/phpdoc API documentation] for eAccelerator 0.9.5-dev (version in svn)
+
+== Support and contact ==
+
+ * [wiki:MailingList Mailing lists] This is preferred over the forum; most developers don't follow the forums.
+ * [http://bugs.php.net/bugs-generating-backtrace.php HOWTO generate a backtrace]
+ * IRC: You can find us at the '''#eaccelerator''' channel on '''irc.freenode.org'''
+
+== Other stuff ==
+ 
+ * [wiki:Team The team]
+ * [wiki:PoweredByeA Websites using eAccelerator] (yes you can spam your company here)
+ * [wiki:BenchTroll Bench/Comparison with other opcode caches]
