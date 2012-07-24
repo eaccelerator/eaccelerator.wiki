@@ -109,4 +109,4 @@ chmod 0777 /tmp/eaccelerator
 
 You need to restart the webserver eAccelerator is running under. Usually this will be Apache, if using eAccelerator with Lighttpd and fastcgi, you need to kill the main PHP fastcgi server.
 
-[wiki:TroubleShooting#Veryfiing Verify if eAccelerator works]
+[[TroubleShooting#Veryfiing|Verify if eAccelerator works]]
