@@ -54,6 +54,6 @@ All help is welcome. Spambots have taken over this Trac, so all edit and create 
 
 == Other stuff ==
  
- * [wiki:Team The team]
+ * [[Team|The team]]
  * [wiki:PoweredByeA Websites using eAccelerator] (yes you can spam your company here)
  * [wiki:BenchTroll Bench/Comparison with other opcode caches]
