@@ -154,6 +154,9 @@ Enable or disable caching of compiled scripts on disk. This has no effect on ses
 eaccelerator.shm_only = "0"
 }}}
 
+= Deprecated settings =
+The following settings are deprecated since the removal of the content cache, key/value store and session handler in 0.9.6.
+
 == eaccelerator.compress ==
 
 When using the eaccelerator_content_* api eAccelerator can compress the content before saving it to memory. By default this is set to "1", to disable compression set it to "0".
@@ -185,11 +188,11 @@ eaccelerator.sessions = "shm_and_disk"
 eaccelerator.content  = "shm_and_disk"
 }}}
 
-== The webinterface ==
+= The webinterface =
 
 eAccelerator can be managed through a webinterface. From version 0.9.5 this webinterface has been fully implemented in php so the settings have been changed.
 
-=== Pre eAccelerator 0.9.5 ===
+== Pre eAccelerator 0.9.5 ==
 
 You need the eaccelerator.php script from the source. For security reasons it's recommended to restrict the usage of this script by your local IP. You also need to set a user and password. The password setting is a md5 hash of your password. You can create this with the eaccelerator_password.php script from the source.
 
@@ -203,7 +206,7 @@ eaccelerator.admin.name="yourusername"
 eaccelerator.admin.password="yourpassword"
 }}}
 
-=== eAccelerator 0.9.5 and higher === 
+== eAccelerator 0.9.5 and higher == 
 
 This control panel uses some admin functions to control eAccelerator. These functions can only be run from scripts that match the path set in eaccelerator.allowed_admin_path. It works in the same way as the open_basedir setting of PHP.
 
