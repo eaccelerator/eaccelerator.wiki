@@ -1,22 +1,19 @@
+== Current contributors ==
+  * Hans Rakers - Project admin, main developer. Active since 2006.
 
-== VIPs (contributors) ==
-  * Segv74, turckmmcache bugfixes, the guy who transform turckmmcache into eAccelerator.
-  * Frank Alcantara, previous project administrator.
-  * Lyle Arnot, code contributor, win32 compilator, lot's of purpose for the project, espanol translator.
-  * Anthony Duerr, english translator, corrector.
-  * Feng Feng, Chinese translator.
-  * Pascal Bleser, Suse packager.
-  * Oden Eriksson, Mandrake packager.
-  * Denny Reeh,  german translator.
-  * Werner Klausen, norsk oversetter.
-  * Olivier Garcia, Debian packager.
-  * Irfan Ahromi, Indonesian translator.
+== Contributors in the past ==
+  * Bart Vanbrabant - Former project leader/admin and main developer from 2005-2012
+  * Franck Tabary - Former admin of the project, initiator of the Turck MMCache fork in 2004
+  * Segv74 - Turck MMCache bugfixes, the guy who transformed Turck MMCache into eAccelerator
+  * Frank Alcantara - previous project administrator
+  * Lyle Arnot - code contributor, win32 compiler/tester, Spanish translations
+  * Anthony Duerr - English translator, corrector
+  * Feng Feng - Chinese translator
+  * Pascal Bleser - Suse packager
+  * Oden Eriksson - Mandrake packager
+  * Denny Reeh - German translator
+  * Werner Klausen - Norsk oversetter
+  * Olivier Garcia - Debian packager
+  * Irfan Ahromi - Indonesian translator
 
-----
-== The main team ==
-
-  '''[http://bart.vanbrabant.eu Bart Vanbrabrant]''' - Project Leader and Admin. Main developer since april 2005 (Belgium).
-
-  '''Hans Rakers''' - Great Coder, most bugfixes of the PHP 5.1 code, working actively since 2006.
-
-  '''[http://www.eaccelerator.net/wiki/franck34 Franck Tabary aka franck34]''' - Previous admin of the project, initiator of the turckmmcache fork in 2004 (France).||
+And of course everyone who helped us by reporting issues.
