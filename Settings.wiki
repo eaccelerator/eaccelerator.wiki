@@ -5,14 +5,14 @@ All the eAccelerator settings are described here. Every setting can be omitted f
 == Loading eAccelerator ==
 
 You must uncomment one (and only one) line from the following to load the eAccelerator extension.
-{{{
+<code>
 extension="eaccelerator.so"
 zend_extension="/usr/lib/php4/eaccelerator.so"
 zend_extension_ts="/usr/lib/php4/eaccelerator.so"
 extension="eaccelerator.dll"
 zend_extension_ts="c:\php4\eaccelerator.dll"
 zend_extension="c:\php4\eaccelerator.dll"
-}}}
+</code>
 
 Take a look at the [[InstallFromSource]] page for how you should be determine where eAccelerator is installed, and which of the lines to uncomment.
 
@@ -20,39 +20,39 @@ Take a look at the [[InstallFromSource]] page for how you should be determine wh
 
 This setting will allow you to control the amount of shared memory eAccelerator should allocate to cache PHP scripts. The number sets the amount of memory in megabytes. Setting this value to 0 will use the default size.
 
-{{{
+<code>
 eaccelerator.shm_size = "0"
-}}}
+</code>
 
 On Linux the maximum amount of memory a process can allocate is limited by the number set in /proc/sys/kernel/shmmax. Allocating more than this value will result in eAccelerator failing to initialize. The size in this file is given in bytes. You can raise this amount with:
 
-{{{
+<code>
 echo value > /proc/sys/kernel/shmmax
-}}}
+</code>
 
 Where ''value'' is the size in bytes you want to use. This value is reset to the default value every time you reboot, but you can raise it permanently by adding the amount you need in /etc/sysctl.conf. This is done by adding:
 
-{{{
+<code>
 kernel.shmmax = value
-}}}
+</code>
 
 == eaccelerator.cache_dir ==
 
 This directory is used for the disk cache. eAccelerator stores precompiled code, session data, content and user entries here. The same data can be stored in shared memory (for quicker access). The default value is "/tmp/eaccelerator".
 
-{{{
+<code>
 eaccelerator.cache_dir = "/tmp/eaccelerator"
-}}}
+</code>
 
 This is easy because that directory is easily writable to everyone, and mounted with noexec.  However, it isn't the best because on a lot of systems this directory is cleared on reboot. A better place is ''/var/cache/eaccelerator''. Create the directory and make sure it's writable to the process eAccelerator runs under.
 
 A safe bet is making it world writable, a safer and cleaner way is making the user php runs under (most of the time the same user as apache or lighttpd) the owner and set 0644 permissions.
 
 The lazy way:
-{{{
+<code>
 mkdir /tmp/eaccelerator
 chmod 0777 /tmp/eaccelerator
-}}}
+</code>
 
 == eaccelerator.enable ==
 
@@ -60,33 +60,33 @@ With this setting you can enable or disable eAccelerator. This may seem like a p
 
 Setting this value to "1" enables eAccelerator, which is also the default value. Setting it to "0" will disable eAccelerator.
 
-{{{
+<code>
 eaccelerator.enable = "1"
-}}}
+</code>
 
 == eaccelerator.optimizer ==
 
 Enables or disables the optimizer which may speed up code execution. Setting it "1" will enable eAccelerator, "0" disables it. By default the optimizer is enabled. The optimizer will only run when the script is compiled before it's cached. 
 
-{{{
+<code>
 eaccelerator.optimizer = "1"
-}}}
+</code>
 
 == eaccelerator.debug ==
 
 Enables or disables debug logging. Setting this to 1 will print information to the log file about the cache hits of a file. This is only useful when debugging eAccelerator for bug reports.
 
-{{{
+<code>
 eaccelerator.debug = 0
-}}}
+</code>
 
 == eaccelerator.log_file ==
 
 Set the log file for eaccelerator. When this option isn't set then the data will be logged to stderr, when using PHP with Apache these lines will be added to the Apache error log.
 
-{{{
+<code>
 eaccelerator.log_file = "/var/log/httpd/eaccelerator_log"
-}}}
+</code>
 
 == eaccelerator.name_space ==
 
@@ -94,9 +94,9 @@ When using the user cache api for storing data in shared memory, all keys are pr
 
 When setting this in the main PHP configuration file this namespace will be used by all vhosts. This value can also be set in the vhost section or even in a .htaccess file to allow sharing of data between only two vhosts.
 
-{{{
+<code>
 eaccelerator.name_space = ""
-}}}
+</code>
 
 == eaccelerator.check_mtime ==
 
@@ -104,9 +104,9 @@ On every hit eAccelerator will check the modification time of a script to see if
 
 By default this check is enabled.
 
-{{{
+<code>
 eaccelerator.check_mtime = "1"
-}}}
+</code>
 
 == eaccelerator.filter ==
 
@@ -116,9 +116,9 @@ Please note that eaccelerator.filter doesn't work on a URL basis but rather on t
 
 Multiple patterns need to be separated by spaces or tabs, but not commas.
 
-{{{
+<code>
 eaccelerator.filter = ""
-}}}
+</code>
 
 == eaccelerator.shm_max ==
 
@@ -126,33 +126,33 @@ By default there is no limit on the maximum size a user can put in shared memory
 
 '''This setting doesn't affect the maximum size for a script!'''
 
-{{{
+<code>
 eaccelerator.shm_max = "0"
-}}}
+</code>
 
 == eaccelerator.shm_ttl ==
 
 When eAccelerator doesn't have enough free shared memory to cache a new script it will remove all scripts from shared memory cache that haven't been accessed in at least ''shm_ttl'' seconds. By default this value is set to "0" which means that eAccelerator won't try to remove any old scripts from shared memory.
 
-{{{
+<code>
 eaccelerator.shm_ttl = "0"
-}}}
+</code>
 
 == eaccelerator.shm_prune_period ==
 
 When eAccelerator doesn't have enough free shared memory to cache a script it tries to remove old scripts if the previous try was made more then "shm_prune_period" seconds ago. Default value is "0" which means that eAccelerator won't try to remove any old script from shared memory.
 
-{{{
+<code>
 eaccelerator.shm_prune_period = "0"
-}}}
+</code>
 
 == eaccelerator.shm_only ==
 
 Enable or disable caching of compiled scripts on disk. This has no effect on session data and content caching. Default value is "0" which allows eAccelerator to use disk and shared memory cache for scripts.
 
-{{{
+<code>
 eaccelerator.shm_only = "0"
-}}}
+</code>
 
 = Deprecated Settings =
 
@@ -162,17 +162,17 @@ The following settings are deprecated since the removal of the content cache, ke
 
 When using the eaccelerator_content_* api eAccelerator can compress the content before saving it to memory. By default this is set to "1", to disable compression set it to "0".
 
-{{{
+<code>
 eaccelerator.compress = "1"
-}}}
+</code>
 
 == eaccelerator.compress_level ==
 
 Compression level used for content caching. Default value is "9" which is the maximum compression level.
 
-{{{
+<code>
 eaccelerator.compress_level = "9"
-}}}
+</code>
 
 == eaccelerator.keys | session | content ==
 
@@ -183,11 +183,11 @@ These settings control the places eAccelerator may cache user content. Possible 
  * '''disk_only''' cache data on disk
  * '''none''' don't cache data
 
-{{{
+<code>
 eaccelerator.keys     = "shm_and_disk"
 eaccelerator.sessions = "shm_and_disk"
 eaccelerator.content  = "shm_and_disk"
-}}}
+</code>
 
 = The web interface =
 
@@ -198,19 +198,19 @@ eAccelerator can be managed through a web interface. From version 0.9.5 this web
 You need the eaccelerator.php script from the source. For security reasons it's recommended to restrict the usage of this script by your local IP. You also need to set a user and password. The password setting is a md5 hash of your password. You can create this with the eaccelerator_password.php script from the source.
 
 To create the eAccelerator password type:
-{{{
+<code>
 php -q eaccelerator_password.php
-}}}
+</code>
 
-{{{
+<code>
 eaccelerator.admin.name="yourusername"
 eaccelerator.admin.password="yourpassword"
-}}}
+</code>
 
 == eAccelerator 0.9.5 and higher == 
 
 This control panel uses some admin functions to control eAccelerator. These functions can only be run from scripts that match the path set in eaccelerator.allowed_admin_path. It works in the same way as the open_basedir setting of PHP.
 
-{{{
+<code>
 eaccelerator.allowed_admin_path = "/var/www/html/controlpanel"
-}}}
+</code>
