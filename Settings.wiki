@@ -154,7 +154,7 @@ Enable or disable caching of compiled scripts on disk. This has no effect on ses
 eaccelerator.shm_only = "0"
 }}}
 
-= Deprecated settings =
+= Deprecated Settings =
 
 The following settings are deprecated since the removal of the content cache, key/value store and session handler in 0.9.6.
 
