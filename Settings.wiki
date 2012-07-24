@@ -1,6 +1,6 @@
 = eAccelerator settings =
 
-All the eAccelerator settings are described here. Every setting can be ommited from the configuration (except the load directive of course), in which case the default value will be used.
+All the eAccelerator settings are described here. Every setting can be omitted from the configuration (except the load directive of course), in which case the default value will be used.
 
 == Loading eAccelerator ==
 
@@ -14,7 +14,7 @@ zend_extension_ts="c:\php4\eaccelerator.dll"
 zend_extension="c:\php4\eaccelerator.dll"
 }}}
 
-Take a look at the [wiki:InstallFromSource] page for how you should be determine where eAccelerator is installed, and which of the lines to uncomment.
+Take a look at the [[InstallFromSource]] page for how you should be determine where eAccelerator is installed, and which of the lines to uncomment.
 
 == eaccelerator.shm_size ==
 
@@ -24,13 +24,13 @@ This setting will allow you to control the amount of shared memory eAccelerator 
 eaccelerator.shm_size = "0"
 }}}
 
-On Linux the maximum amount of memory a process can allocate is limited by the number set in /proc/sys/kernel/shmmax. Allocating more than this value will result in eAccelerator failing to initialise. The size in this file is given in bytes. You can raise this amount with:
+On Linux the maximum amount of memory a process can allocate is limited by the number set in /proc/sys/kernel/shmmax. Allocating more than this value will result in eAccelerator failing to initialize. The size in this file is given in bytes. You can raise this amount with:
 
 {{{
 echo value > /proc/sys/kernel/shmmax
 }}}
 
-Where ''value'' is the size in bytes you want to use. This value is reset to the default value evertime you reboot, but you can raise it permanently by adding the amount you need in /etc/sysctl.conf. This is done by adding:
+Where ''value'' is the size in bytes you want to use. This value is reset to the default value every time you reboot, but you can raise it permanently by adding the amount you need in /etc/sysctl.conf. This is done by adding:
 
 {{{
 kernel.shmmax = value
@@ -46,7 +46,7 @@ eaccelerator.cache_dir = "/tmp/eaccelerator"
 
 This is easy because that directory is easily writable to everyone, and mounted with noexec.  However, it isn't the best because on a lot of systems this directory is cleared on reboot. A better place is ''/var/cache/eaccelerator''. Create the directory and make sure it's writable to the process eAccelerator runs under.
 
-A safe bet is making it world writeable, a safer and cleaner way is making the user php runs under (most of the time the same user as apache or lighttpd) the owner and set 0644 permissions.
+A safe bet is making it world writable, a safer and cleaner way is making the user php runs under (most of the time the same user as apache or lighttpd) the owner and set 0644 permissions.
 
 The lazy way:
 {{{
@@ -56,7 +56,7 @@ chmod 0777 /tmp/eaccelerator
 
 == eaccelerator.enable ==
 
-With this setting you can enable or disable eAccelerator. This may seem like a pretty stupid setting, but it can be very useful. For example this setting can also be used in the vhost section of the Apache configuration. It allows you to disable eAccelerator for a certian vhost by placing ''php_admin_value eaccelerator.enable 0'' in the vhost section.
+With this setting you can enable or disable eAccelerator. This may seem like a pretty stupid setting, but it can be very useful. For example this setting can also be used in the vhost section of the Apache configuration. It allows you to disable eAccelerator for a certain vhost by placing ''php_admin_value eaccelerator.enable 0'' in the vhost section.
 
 Setting this value to "1" enables eAccelerator, which is also the default value. Setting it to "0" will disable eAccelerator.
 
@@ -90,7 +90,7 @@ eaccelerator.log_file = "/var/log/httpd/eaccelerator_log"
 
 == eaccelerator.name_space ==
 
-When using the user cache api for storing data in shared memory, all keys are prepended by the hostname used for the current request. This hostname equals the ServerName set in the vhost section of apache. This is done to avoid duplicate keys between vhosts. Sometimes this behaviour is desired to share data between vhosts. When setting this option this namespace is used to prepend to each key. By default this is set to "" which instructs eAccelerator to use the hostname as namespace.
+When using the user cache api for storing data in shared memory, all keys are prepended by the hostname used for the current request. This hostname equals the ServerName set in the vhost section of apache. This is done to avoid duplicate keys between vhosts. Sometimes this behavior is desired to share data between vhosts. When setting this option this namespace is used to prepend to each key. By default this is set to "" which instructs eAccelerator to use the hostname as namespace.
 
 When setting this in the main PHP configuration file this namespace will be used by all vhosts. This value can also be set in the vhost section or even in a .htaccess file to allow sharing of data between only two vhosts.
 
@@ -114,7 +114,7 @@ Determine which PHP files can be cached. You can specify the pattern (for exampl
 
 Please note that eaccelerator.filter doesn't work on a URL basis but rather on the absolute filesystem path, so a filter of !/home* would exclude all scripts in /home from being cached.
 
-Multiple patterns need to be seperated by spaces or tabs, but not commas.
+Multiple patterns need to be separated by spaces or tabs, but not commas.
 
 {{{
 eaccelerator.filter = ""
@@ -148,7 +148,7 @@ eaccelerator.shm_prune_period = "0"
 
 == eaccelerator.shm_only ==
 
-Enable or disable caching of compiled scripts on disk. This has no effect on session data and content caching. Default value is "0" which allows eAccelerator to use disk and shared memory cacche for scripts.
+Enable or disable caching of compiled scripts on disk. This has no effect on session data and content caching. Default value is "0" which allows eAccelerator to use disk and shared memory cache for scripts.
 
 {{{
 eaccelerator.shm_only = "0"
@@ -189,9 +189,9 @@ eaccelerator.sessions = "shm_and_disk"
 eaccelerator.content  = "shm_and_disk"
 }}}
 
-= The webinterface =
+= The web interface =
 
-eAccelerator can be managed through a webinterface. From version 0.9.5 this webinterface has been fully implemented in php so the settings have been changed.
+eAccelerator can be managed through a web interface. From version 0.9.5 this web interface has been fully implemented in php so the settings have been changed.
 
 == Pre eAccelerator 0.9.5 ==
 
