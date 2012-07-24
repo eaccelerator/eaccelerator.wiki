@@ -5,14 +5,14 @@ All the eAccelerator settings are described here. Every setting can be omitted f
 == Loading eAccelerator ==
 
 You must uncomment one (and only one) line from the following to load the eAccelerator extension.
-<code>
+<pre>
 extension="eaccelerator.so"
 zend_extension="/usr/lib/php4/eaccelerator.so"
 zend_extension_ts="/usr/lib/php4/eaccelerator.so"
 extension="eaccelerator.dll"
 zend_extension_ts="c:\php4\eaccelerator.dll"
 zend_extension="c:\php4\eaccelerator.dll"
-</code>
+</pre>
 
 Take a look at the [[InstallFromSource]] page for how you should be determine where eAccelerator is installed, and which of the lines to uncomment.
 
@@ -49,10 +49,10 @@ This is easy because that directory is easily writable to everyone, and mounted 
 A safe bet is making it world writable, a safer and cleaner way is making the user php runs under (most of the time the same user as apache or lighttpd) the owner and set 0644 permissions.
 
 The lazy way:
-<code>
+<pre>
 mkdir /tmp/eaccelerator
 chmod 0777 /tmp/eaccelerator
-</code>
+</pre>
 
 == eaccelerator.enable ==
 
@@ -177,17 +177,22 @@ eaccelerator.compress_level = "9"
 == eaccelerator.keys | session | content ==
 
 These settings control the places eAccelerator may cache user content. Possible values are:
- * '''shm_and_disk''' cache data in shared memory and on disk (default value)
- * '''shm''' cache data in shared memory or on disk if shared memory is full or data size greater then "eaccelerator.shm_max"
- * '''shm_only''' cache data in shared memory
- * '''disk_only''' cache data on disk
- * '''none''' don't cache data
+* shm_and_disk
+** cache data in shared memory and on disk (default value)
+* shm
+** cache data in shared memory or on disk if shared memory is full or data size greater then "eaccelerator.shm_max"
+* shm_only
+** cache data in shared memory
+* disk_only
+** cache data on disk
+* none
+** don't cache data
 
-<code>
+<pre>
 eaccelerator.keys     = "shm_and_disk"
 eaccelerator.sessions = "shm_and_disk"
 eaccelerator.content  = "shm_and_disk"
-</code>
+</pre>
 
 = The web interface =
 
@@ -202,10 +207,10 @@ To create the eAccelerator password type:
 php -q eaccelerator_password.php
 </code>
 
-<code>
+<pre>
 eaccelerator.admin.name="yourusername"
 eaccelerator.admin.password="yourpassword"
-</code>
+</pre>
 
 == eAccelerator 0.9.5 and higher == 
 
