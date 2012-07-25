@@ -10,8 +10,8 @@ This release only contains some bugfixes and code cleanups. This release is stil
 
 == Download ==
 
-* https://github.com/eaccelerator/eaccelerator/downloads/eaccelerator-0.9.4.tar.bz2
-* https://github.com/eaccelerator/eaccelerator/downloads/eaccelerator-0.9.4.zip
+* [[https://github.com/eaccelerator/eaccelerator/downloads/eaccelerator-0.9.4.tar.bz2|eaccelerator-0.9.4.tar.bz2]]
+* [[https://github.com/eaccelerator/eaccelerator/downloads/eaccelerator-0.9.4.zip|eaccelerator-0.9.4.zip]]
 
 The SHA1SUM can be found in the [https://sourceforge.net/project/shownotes.php?release_id=393939&group_id=122249 release notes] on SF.
 
