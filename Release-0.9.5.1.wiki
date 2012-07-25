@@ -4,7 +4,7 @@ Changes in this version (from 0.9.5)
 
 * Fix bug that causes problems with protected attributes and php 5.2
 * Fix ttl bug in list_keys
-   
+
 Known issues:
 
 * Exceptions aren't catched by try catch due to optimizer bug, see bugreport #242.
