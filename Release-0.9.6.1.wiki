@@ -7,7 +7,7 @@ Fix some PHP 5.3 related issues. Only minor bugs have been fixed.
 You can download it from http://bart.eaccelerator.net/source/0.9.6.1/ or from SourceForge.
 
 SHA1SUM
-{{{
+<pre>
 c95e87229a6e674b4994d4fc13278e516ea314f9  eaccelerator-0.9.6.1.tar.bz2
 0ef91fb7579c3bf5c0e94d5ec2521c389de91ba8  eaccelerator-0.9.6.1.zip
-}}}
+</pre>
