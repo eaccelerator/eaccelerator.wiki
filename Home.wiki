@@ -26,6 +26,7 @@ The latest release, '''0.9.6.1''', features support for PHP 5.3 and also works w
 
 == Source code ==
 
+Releases can be found at https://github.com/eaccelerator/eaccelerator/downloads/
 Source code is available through Github at https://github.com/eaccelerator/eaccelerator/
 
 == Documentation ==
