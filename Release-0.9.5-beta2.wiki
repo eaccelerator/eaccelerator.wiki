@@ -1,10 +1,10 @@
-
 = Release 0.9.5 beta2 =
 
 There are some big changes in this beta:
- * The shared memory functions, session handler and content cache are disabled by default now. They are only used by a small amount of           users and they could allow local users to fill up the memory, if they aren't secured properly.
- * The old web control panel and the disassembler have been removed from the code. They have been replaced with a set of php functions           that allow the same functionality to be implemented in a PHP script. The control.php and the dasm.php files are such scripts. More           information about this can be found in the [http://eaccelerator.net/browser/eaccelerator/trunk/README README].
- * A lot of bugfixes which bring us closer to full PHP 5.1 support.
+
+* The shared memory functions, session handler and content cache are disabled by default now. They are only used by a small amount of users and they could allow local users to fill up the memory, if they aren't secured properly.
+ * The old web control panel and the disassembler have been removed from the code. They have been replaced with a set of php functions that allow the same functionality to be implemented in a PHP script. The control.php and the dasm.php files are such scripts. More information about this can be found in the README.
+* A lot of bug fixes which bring us closer to full PHP 5.1 support.
     
 This version is already quite stable and some people are already using it in production environments. Please test this beta2 as good and as much as you can. If you find a bug, report it back to us on the website and if possible add a small snippet of code so we can reproduce it.
 
@@ -12,13 +12,12 @@ Note: always clean the file cache before upgrading. Otherwise you'll get into tr
 
 == Download ==
 
-Download it from [https://sourceforge.net/project/showfiles.php?group_id=122249&package_id=133446&release_id=408973 sourceforge]
-The checksums can be found in the release notes on sf.net
+Download it from https://github.com/eaccelerator/eaccelerator/downloads/
 
 == Changelog ==
 
-Changelog since [http://www.eaccelerator.net/wiki/Release-0.9.5-beta1#Changelog beta1]
-
+Changelog since 0.9.5-beta1
+<pre>
 2006-04-11  Bart Vanbrabant <bart.vanbrabant at zoeloelip.be>
  * Silenced the unlock function for win32 until a windows developer can take a look at it.
  * Updated the README a little more for the new control panel
@@ -76,13 +75,13 @@ Changelog since [http://www.eaccelerator.net/wiki/Release-0.9.5-beta1#Changelog 
  * Moved some function defs from eaccelerator.h to the right files.
 
 2006-03-06  Bart Vanbrabant <bart.vanbrabant at zoeloelip.be>
- * Removed the old webui and made a new controlpanel and disassembler.
+ * Removed the old webui and made a new control panel and disassembler.
  * Added php api documentation
 
 2006-03-02  Bart Vanbrabant <bart.vanbrabant at zoeloelip.be>
  * Changed copyright dates to 2006
  * Updated the eaccelerator url in some last files
- * I removed all authors from specific files. Authors can be traced through mmcache and eaccelerator cvs. I did this because some          names should be added to quite some source files while others have added their own while contributing less then the once not mentoined. All contributors are credited in the AUTHORS file and specific information can be found in the Changelog and cvs.
+ * I removed all authors from specific files. Authors can be traced through mmcache and eaccelerator cvs. I did this because some          names should be added to quite some source files while others have added their own while contributing less then the once not mentioned. All contributors are credited in the AUTHORS file and specific information can be found in the Changelog and cvs.
 
 2006-03-01  Hans Rakers <hans at parse dot nl>
  * Bunch of Win32 fixes. It compiles cleanly now (tested with VC++ 6.0)
@@ -92,4 +91,5 @@ Changelog since [http://www.eaccelerator.net/wiki/Release-0.9.5-beta1#Changelog 
 2006-02-28  Bart Vanbrabant <bart.vanbrabant at zoeloelip.be>
  * Changed the module entry url to eaccelerator.net and year
  * Removed the crash function
- * Disable the keys, session and content cache by default. These could result in a local DoS by cache poisioning
+ * Disable the keys, session and content cache by default. These could result in a local DoS by cache poisoning
+</pre>
