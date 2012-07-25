@@ -14,9 +14,9 @@ Changes in this version:
 
 == Download ==
 
-You can download it from http://bart.eaccelerator.net/source/0.9.6/ or from source forge.
+You can download it from https://github.com/eaccelerator/eaccelerator/downloads
 
 SHA1SUM
-{{{
+<pre>
 6544decdee776eaff7bf68a032daf6d1fb60f953  eaccelerator-0.9.6-rc2.tar.bz2
-}}}
+</pre>
