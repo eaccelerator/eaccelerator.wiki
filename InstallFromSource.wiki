@@ -20,30 +20,30 @@ You need to run these commands in the eAccelerator source directory. eAccelerato
 The phpize and php-config scripts are available in the development packages of your distro. For fedora this is php-devel, for debian php-dev, other distribution should be similar.
 
 When you have only '''one''' php install, it's safe to run these commands in the source directory:
-{{{
+<pre>
 phpize
 ./configure 
 make
-}}}
+</pre>
 
 The ''phpize'' and ''php-config'' are the ones that are in your path. When you have more then one php install or the phpize and php-config scripts aren't in your path then you should follow this procedure. This example has php installed in /opt/php, this is the path of the --prefix option given to the php configuration script.
 
-{{{
+<pre>
 export PHP_PREFIX="/opt/php"
 $PHP_PREFIX/bin/phpize
-./configure --enable-eaccelerator=shared --with-php-config=$PHP_PREFIX/bin/php-config
+./configure --enable-shared --with-php-config=$PHP_PREFIX/bin/php-config
 make
-}}}
+</pre>
 
-For more information about the options for the configure script you should read the [wiki:CompileConfiguration] page.
+For more information about the options for the configure script you should read the [[CompileConfiguration]] page.
 
 After compilation, there should be a "eaccelerator.so" file in the modules subdirectory of the eAccelerator source directory.
 
 === Step 2. Installing eAccelerator ===
 
-{{{
+<pre>
 make install
-}}}
+</pre>
 
 This will copy the previously created eAccelerator binary to the php extension directory. When this command ends, it will print out the directory in which eAccelerator has been installed.
 
@@ -55,7 +55,7 @@ If you have /etc/php.d directory, you should copy eaccelerator.ini to it and mod
 
 To install as Zend extension:
 
-{{{
+<pre>
 zend_extension="/usr/lib/php4/eaccelerator.so"
 eaccelerator.shm_size="16"
 eaccelerator.cache_dir="/tmp/eaccelerator"
@@ -64,19 +64,16 @@ eaccelerator.optimizer="1"
 eaccelerator.check_mtime="1"
 eaccelerator.debug="0"
 eaccelerator.filter=""
-eaccelerator.shm_max="0"
 eaccelerator.shm_ttl="0"
 eaccelerator.shm_prune_period="0"
 eaccelerator.shm_only="0"
-eaccelerator.compress="1"
-eaccelerator.compress_level="9"
-}}}
+</pre>
 
 If you use a thread safe build of PHP you must use "zend_extension_ts" instead of "zend_extension".
 
 To install as PHP extension:
 
-{{{
+<pre>
 extension="eaccelerator.so"
 eaccelerator.shm_size="16"
 eaccelerator.cache_dir="/tmp/eaccelerator"
@@ -85,13 +82,10 @@ eaccelerator.optimizer="1"
 eaccelerator.check_mtime="1"
 eaccelerator.debug="0"
 eaccelerator.filter=""
-eaccelerator.shm_max="0"
 eaccelerator.shm_ttl="0"
 eaccelerator.shm_prune_period="0"
 eaccelerator.shm_only="0"
-eaccelerator.compress="1"
-eaccelerator.compress_level="9"
-}}}
+</pre>
 
 === Step 4. Creating cache directory ===
 
@@ -100,13 +94,13 @@ One last very important step is creating the cache directory that you configured
 A safe bet is making it world writable. A safer and cleaner way would be to change the owner of the directory to the same user PHP runs as (most of the time the same user as Apache or Lighttpd) and set 0644 permissions.
 
 The lazy way:
-{{{
+<pre>
 mkdir /tmp/eaccelerator
 chmod 0777 /tmp/eaccelerator
-}}}
+</pre>
 
 === Step 5. Checking if it works ===
 
-You need to restart the webserver eAccelerator is running under. Usually this will be Apache, if using eAccelerator with Lighttpd and fastcgi, you need to kill the main PHP fastcgi server.
+You need to restart the webserver eAccelerator is running under. Usually this will be Apache, if using eAccelerator with Lighttpd and FastCGI, you need to kill the main PHP FastCGI server.
 
 [[TroubleShooting#Veryfiing|Verify if eAccelerator works]]
