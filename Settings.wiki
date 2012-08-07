@@ -88,16 +88,6 @@ Set the log file for eaccelerator. When this option isn't set then the data will
 eaccelerator.log_file = "/var/log/httpd/eaccelerator_log"
 </code>
 
-== eaccelerator.name_space ==
-
-When using the user cache api for storing data in shared memory, all keys are prepended by the hostname used for the current request. This hostname equals the ServerName set in the vhost section of apache. This is done to avoid duplicate keys between vhosts. Sometimes this behavior is desired to share data between vhosts. When setting this option this namespace is used to prepend to each key. By default this is set to "" which instructs eAccelerator to use the hostname as namespace.
-
-When setting this in the main PHP configuration file this namespace will be used by all vhosts. This value can also be set in the vhost section or even in a .htaccess file to allow sharing of data between only two vhosts.
-
-<code>
-eaccelerator.name_space = ""
-</code>
-
 == eaccelerator.check_mtime ==
 
 On every hit eAccelerator will check the modification time of a script to see if it changed and needs to be recompiled. Although this is a lot faster then opening the file and compiling it, this still adds some overhead because a ''stat'' call needs to be done every time. This setting allows you to disable this check. The downside of disabling this check is that you need to manually clean the eAccelerator cache when you update a file.
@@ -157,6 +147,16 @@ eaccelerator.shm_only = "0"
 = Deprecated Settings =
 
 The following settings are deprecated since the removal of the content cache, key/value store and session handler in 0.9.6.
+
+== eaccelerator.name_space ==
+
+When using the user cache api for storing data in shared memory, all keys are prepended by the hostname used for the current request. This hostname equals the ServerName set in the vhost section of apache. This is done to avoid duplicate keys between vhosts. Sometimes this behavior is desired to share data between vhosts. When setting this option this namespace is used to prepend to each key. By default this is set to "" which instructs eAccelerator to use the hostname as namespace.
+
+When setting this in the main PHP configuration file this namespace will be used by all vhosts. This value can also be set in the vhost section or even in a .htaccess file to allow sharing of data between only two vhosts.
+
+<code>
+eaccelerator.name_space = ""
+</code>
 
 == eaccelerator.compress ==
 
