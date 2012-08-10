@@ -1,4 +1,3 @@
-
 = Compile configuration = 
 
 The options available can be listed by running ''configure --help'' 
@@ -22,7 +21,9 @@ Enable the debug code so eaccelerator logs verbosely.
 When using sysvipc semaphores for locking, eAccelerator needs to know the userid PHP will be running under. This is usually the user your webserver is running under.
 
 == --without-eaccelerator-doc-comment-inclusion ==
-This makes eAccelerator strip doc-comments from internal php structures, which saves shared memory space. This option breaks the Reflection API, and this is why eAccelerator stores doc comments by default now.
+This makes eAccelerator strip doc-comments from internal php structures, which saves shared memory space. 
+
+'''This option breaks the Reflection API, and this is why eAccelerator stores doc comments by default now (in the current master branch and future releases). Stripping doc comments breaks frameworks like Symfony, so use with caution!'''
 
 = Deprecated options =
 
