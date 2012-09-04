@@ -3,10 +3,10 @@
 == Installation ==
 (note: don't forget to read README file in your distribution)
 
- * '''I can't find the configure script, where is it?'''[[br]]
+ * '''I can't find the configure script, where is it?'''
    There is no configure script, please read the README file (search 'phpize' keyword)
 
- * '''On freebsd, when I ./configure ![...], my box says 'ltconfig: you must specify a host type if you use --no-verify', eaccelerator can't compile ..'''[[br]]
+ * '''On freebsd, when I ./configure ![...], my box says 'ltconfig: you must specify a host type if you use --no-verify', eaccelerator can't compile ..'''
    If you are using libtool 1.3[[br]]
    ./configure --enable-eaccelerator=shared i386-unknown-freebsd5.3[[br]]
    If you are using 1.4, run configure directly [[br]]
