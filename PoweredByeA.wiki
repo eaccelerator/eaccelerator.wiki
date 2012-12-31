@@ -10,7 +10,7 @@ Place your website here ordered by the first letter. So if you want to be on top
 
 == Websites using eAccelerator ==
 [http://www.csgo-france.com/ CSGO-France.com - french CSGO community !]
- * http://www.csgo-france.com/ CSGO-France.com - french CSGO community ! Based on Xenforo Board system and eAccelerator :)
+ * http://www.csgo-france.com/ CSGO-France.com (2012/12/31) - french CSGO community ! Based on Xenforo Board system and eAccelerator :)
 
 
 [http://www.coozila.com/ Coozila! Search Web]
