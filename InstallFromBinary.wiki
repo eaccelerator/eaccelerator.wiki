@@ -1,5 +1,4 @@
 
-
 = Install from a binary distribution = 
 
 == *nix ==
@@ -10,7 +9,7 @@ eAccelerator seems to be available for most Linux and BSD distributions.
 
  * XAMMP
  * http://www.sitebuddy.com/PHP/Accelerators/eAccelerator_windows_binaries_builds
- * http://www.arnot.info/eaccelerator
- * http://www.badongo.com/file/9536920 eAccelerator0953 and eLoader on php5.2.6 compiled by ileadu.bbs [ At ) ptt dot cc
+ * http://www.arnot.info/eaccelerator (as February 2012 not available)
+ * http://www.badongo.com/file/9536920 eAccelerator0953 and eLoader on php5.2.6 compiled by ileadu.bbs [ At ) ptt dot cc (as February 2012 not available)
 
  * http://www.apachelounge.com/
