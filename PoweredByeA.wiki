@@ -613,6 +613,8 @@ Electronic flashcard system (polish language version)
 
 == Companies offering hosting with eAccelerator enabled ==
 
+ * http://www.digi-web.gr (2013/10/09) - Web Services in Greece - Athens. All sites are using Eaccelerator!
+
  * http://hostimvse.ru (2010/10/14) - Russian hosting company. Servers location in Russia, Ukraine and Germany. Support speeking by english and russian. We hosting any projects, and for every we using eAccelerator/memcached/PHP5 FastCGI.
 
  * http://www.click-media.gr (2008/02/27) - Web hosting in Greece, based in Athens. All sites are powered by Eaccelerator by default.
